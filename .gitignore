@@ -1,0 +1,21 @@
+# Editor / IDE
+*.code-workspace
+.vscode/
+
+# Compiled C binaries and objects
+*.o
+*.out
+*.exe
+A1_Plant/arsip_cli
+A2_A3_Eksploitasi/reservasi_tiket
+A2_A3_Eksploitasi/reservasi_tiket_patched
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS / temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
